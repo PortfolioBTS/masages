@@ -38,13 +38,13 @@
   "dependencies": {
     "connect-pg-simple": "^10.0.0",
     "cookie-parser": "^1.4.7",
-    "dotenv": "^18.0.8",
+    "dotenv": "^18.0.10",
     "express": "^4.18.2",
-    "express-rate-limit": "^8.7.1",
+    "express-rate-limit": "^8.7.5",
     "express-session": "^1.17.3",
     "multer": "^2.4.0",
     "pg": "^8.23.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "socket.io": "^4.8.4"
   }
 }
